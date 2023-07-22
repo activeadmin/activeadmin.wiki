@@ -1,12 +1,12 @@
 **These are work-in-progress notes for the next major version of ActiveAdmin that is currently in development**. 
 
-Part of the upgrade project is to update our docs to use a simple, off the shelf tool like VitePress so we are using the wiki temporarily to house these notes while make them easy to edit as we work on the next major version.
+Part of the upgrade project is to update our docs to use a simple, off-the-shelf tool like VitePress, so we are using the wiki temporarily to contain these notes as we work on the next major version.
 
 ## ActiveAdmin v4
 
 ActiveAdmin v4 relies on `cssbundling-rails` and `jsbundling-rails` using TailwindCSS, Flowbite and esbuild. Our custom JS has been rewritten using current supported standards so jQuery and jQuery UI have been removed.
 
-Important: the add/remove functionality for has-many forms remains supported, but there is **no has-many-sortable functionality** in this release. **If that is a critical need for your integration, please do not upgrade**. We are open to proposals from the community but we are not actively working on adding that functionality.
+Important: the add/remove functionality for has-many forms remains supported, but there is **no has-many-sortable functionality** in this release. If that is a critical need for your integration, **please, do not upgrade**. We are open to proposals from the community as we have no plans on adding that functionality.
 
 ### Breaking Changes
 - Webpacker support has been removed.
@@ -17,6 +17,7 @@ Important: the add/remove functionality for has-many forms remains supported, bu
 - StatusTag no longer adds the given label as a CSS class. The only classes applied by the component are: status_tag, yes, no, unset. Use the `class: ...` option to add your own classes dynamically.
 - The prebuilt IndexAs components, other than `IndexAsTable`, have been removed. If you need a custom index page, please create your own custom index-as class which remains supported.
 - Columns component no longer has any custom properties. It uses a CSS Grid to create an even set of columns that can be modified with TailwindCSS classes e.g. modify for smaller viewports. This component is now deprecated as it can be replicated with matching HTML elements and a CSS class.
+- Batch Actions Form DSL has been removed but replaced with custom form and modal support. More below.
 - Clearing filters now just reloads the collection page.
 - The `dropdown: true` support has been removed from IndexAsTable `actions` method.
 - The `<body>` element no longer has dynamic classes (e.g. controller or action name) set. Open to adding these as data attributes instead.
