@@ -20,7 +20,7 @@ Important: the add/remove functionality for has-many forms remains supported, bu
 - Batch Actions Form DSL has been removed but replaced with custom form and modal support. More below.
 - Clearing filters now just reloads the collection page.
 - The `dropdown: true` support has been removed from IndexAsTable `actions` method.
-- The `<body>` element no longer has dynamic classes (e.g. controller or action name) set. Open to adding these as data attributes instead.
+- The `<body>` element now uses data attributes instead of classes for dynamic values e.g. controller or action name.
 
 ### Enhancements:
 - DropdownMenu `item` method now accepts a block so you can add something other than a link e.g. horizontal divider.
