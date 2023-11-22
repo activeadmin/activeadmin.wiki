@@ -4,7 +4,7 @@ Part of the upgrade project is to update our docs to use a simple, off-the-shelf
 
 ## ActiveAdmin v4
 
-ActiveAdmin v4 relies on `cssbundling-rails` using TailwindCSS and Flowbite. Our custom JS is served using Sprockets and has been rewritten using current supported standards so jQuery and jQuery UI have been removed.
+ActiveAdmin v4 relies on `cssbundling-rails` using TailwindCSS and Flowbite. Our custom JS is served using Sprockets and has been rewritten using current standards so jQuery and jQuery UI have been removed.
 
 Important: the add/remove functionality for has-many forms remains supported, but there is **no has-many-sortable functionality** in this release. If that is a critical need for your integration, **please, do not upgrade**. We are open to proposals from the community as we have no plans on adding that functionality.
 
@@ -13,6 +13,7 @@ Important: the add/remove functionality for has-many forms remains supported, bu
 - jQuery and jQuery UI have been removed.
 - UnsupportedBrowser component has been removed.
 - Sidebar base class has changed to Component from Panel and the default title has been removed to allow for more content and styling. If you still want a panel, just add a panel around the contents of your sidebar section with the original title.
+- Show page `attributes_table` is no longer wrapped in a Panel by default. If you still want a panel, just wrap the `attributes_table` with one and the desired title.
 - Panel no longer has a `header_action` method.
 - StatusTag no longer adds the given label as a CSS class. The only classes applied by the component are: status_tag, yes, no, unset. Use the `class: ...` option to add your own classes dynamically.
 - The prebuilt IndexAs components, other than `IndexAsTable`, have been removed. If you need a custom index page, please create your own custom index-as class which remains supported.
