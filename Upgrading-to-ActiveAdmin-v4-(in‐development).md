@@ -11,20 +11,22 @@ Important: the add/remove functionality for has-many forms remains supported, bu
 ### Breaking Changes
 - Webpacker support has been removed.
 - jQuery and jQuery UI have been removed.
-- UnsupportedBrowser component has been removed.
-- Sidebar base class has changed to Component from Panel and the default title has been removed to allow for more content and styling. If you still want a panel, just add a panel around the contents of your sidebar section with the original title.
+- The UnsupportedBrowser component and unsupported_browser_matcher config have been removed.
+- The Columns component has been removed. Replace each with div tags and use TailwindCSS classes (grid, flex, etc.) on the parent div with the layout approach (grid, flex, etc.) for desired breakpoints.
+- Sidebar base class has changed from Panel to Component for custom content and styling. If you still want a panel, just add a panel around the contents of your sidebar section with the original title.
 - Show page `attributes_table` is no longer wrapped in a Panel by default. If you still want a panel, just wrap the `attributes_table` with one and the desired title.
 - Panel no longer has a `header_action` method.
 - StatusTag no longer adds the given label as a CSS class. The only classes applied by the component are: status_tag, yes, no, unset. Use the `class: ...` option to add your own classes dynamically.
-- The prebuilt IndexAs components, other than `IndexAsTable`, have been removed. If you need a custom index page, please create your own custom index-as class which remains supported.
-- Columns component no longer has any custom properties. It uses a CSS Grid to create an even set of columns that can be modified with TailwindCSS classes e.g. modify for smaller viewports. This component is now deprecated as it can be replicated with matching HTML elements and a CSS class.
+- The IndexAsBlog, IndexAsBlock and IndexAsGrid components have been removed. If you need a custom index page, please create your own custom index-as class which remains supported.
 - Batch Actions Form DSL has been removed but replaced with custom form and modal support. More below.
+- An ActiveAdmin or Arbre Component will no longer add a CSS class name by default.
 - Clearing filters now just reloads the collection page.
-- The `dropdown: true` support has been removed from IndexAsTable `actions` method.
 - The `<body>` element now uses data attributes instead of classes for dynamic values e.g. controller or action name.
 
 ### Enhancements:
+- Dark mode theme
+- Mobile web support
 - DropdownMenu `item` method now accepts a block so you can add something other than a link e.g. horizontal divider.
 - StatusTag by default now uses separate labels for `false` ("No") and `nil` ("Unknown") with locale overrides available.
 - jQuery UI Datepicker has been replaced with a native HTML date input. If you prefer a custom date picker, you can now apply your own.
-- Batch Actions Form DSL has been removed. You can now specify a partial and modal-id to supply your own custom modal form. Clicking the batch action with that config will open the modal and a JS event will automatically apply so when that form is submitted, your batch action will receive the given inputs as before.
+- Batch Actions Form DSL has been removed. You can now specify a partial and modal-id trigger to supply your own custom modal form. Clicking the batch action with that config will open the modal and a JS event will automatically apply so when that form is submitted, your batch action will receive the given inputs as before. Flowbite JS is used but since a batch action allows setting HTML data attributes, you can use your own modal library too.
