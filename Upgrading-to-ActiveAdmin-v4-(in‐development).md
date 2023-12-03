@@ -12,14 +12,16 @@ Important: the add/remove functionality for has-many forms remains supported, bu
 - Webpacker support has been removed.
 - jQuery and jQuery UI have been removed.
 - The UnsupportedBrowser component and unsupported_browser_matcher config have been removed.
-- The Columns component has been removed. Replace each with div tags and use TailwindCSS classes (grid, flex, etc.) on the parent div with the layout approach (grid, flex, etc.) for desired breakpoints.
+- The Columns component has been removed. Replace each with div tags and use TailwindCSS classes (grid, flex, etc.) on the parent div for desired breakpoints.
 - Sidebar base class has changed from Panel to Component for custom content and styling. If you still want a panel, just add a panel around the contents of your sidebar section with the original title.
 - Show page `attributes_table` is no longer wrapped in a Panel by default. If you still want a panel, just wrap the `attributes_table` with one and the desired title.
 - Panel no longer has a `header_action` method.
 - StatusTag no longer adds the given label as a CSS class. The only classes applied by the component are: status_tag, yes, no, unset. Use the `class: ...` option to add your own classes dynamically.
 - The IndexAsBlog, IndexAsBlock and IndexAsGrid components have been removed. If you need a custom index page, please create your own custom index-as class which remains supported.
 - Batch Actions Form DSL has been removed but replaced with custom form and modal support. More below.
-- An ActiveAdmin or Arbre Component will no longer add a CSS class name by default.
+- An ActiveAdmin::Component will no longer generate and add a CSS class using the component class name by default unless given. 
+- Your action_item links are no longer styled by default. Add your own CSS class(es) or use the action_item_button class.
+- Typographic elements (e.g. headings, lists) are not styled by default. Use Tailwind’s official Typography plugin or add your own alternative, using a scoped class. 
 - Clearing filters now just reloads the collection page.
 - The `<body>` element now uses data attributes instead of classes for dynamic values e.g. controller or action name.
 
