@@ -63,7 +63,6 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 ## Users, Authentication and Authorization
 ### Devise
 * [How to Implement a Single User Model with Rails, ActiveAdmin, and Devise](http://dan.doezema.com/2012/02/how-to-implement-a-single-user-model-with-rails-activeadmin-and-devise/)
-* [[How to invite users in active admin with devise invitable]]
 * [Create an ActiveAdmin account by Cloning a Devise User account](https://coderwall.com/p/k4bbnq/create-an-activeadmin-account-by-cloning-a-devise-user-account)
 * [Implementing Devise Single Sign On with ActiveAdmin](https://coderwall.com/p/xalqmq/rails-4-extranet-and-e-commerce-application-implementing-devise-single-sign-on-with-active-admin-comfy-mexican-sofa-and-spree-commerce)
 * [Adding Two-Factor Authentication in ActiveAdmin](https://medium.com/@acesubido/adding-two-factor-authentication-in-activeadmin-2ed134b60042) using devise-two-factor gem.
@@ -74,7 +73,6 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [Salesforce OAuth2 authentication with Active Admin](http://ejholmes.io/2012/04/08/active-admin-with-omniauth.html)
 
 ### Other
-* [[How to add User Accounts for users to administer their personal accounts]]
 * [Tracking user logins and displaying results in ActiveAdmin](https://labs.kollegorna.se/blog/2015/05/activeadmin-logins/)
 * [Authorizing resources with CanCanCan](https://activeadmin.info/13-authorization-adapter.html#using-the-cancan-adapter)
 
@@ -93,7 +91,6 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [How to filter IS NULL in ActiveAdmin](http://stackoverflow.com/questions/12038138/how-to-filter-is-null-in-activeadmin)
 * [Using ActiveRecord scopes with activeadmin](http://www.reinteractive.net/posts/189-using-activerecord-scopes-with-activeadmin)
 * [Presenting SQL views through ActiveAdmin](http://lorefnon.me/2014/07/13/presenting-sql-views-through-active-admin.html)
-* [[How to Add In Page Editing Using Gem best_in_place]]
 * [Make some column quick-editable on the index list page](http://amolnpujari.wordpress.com/2013/10/23/activeadmin-cool-tweaks/)
 * [Quick add and quick edit on ActiveAdmin](http://helabs.com/blog/2014/05/28/quick-add-and-quick-edit-on-active-admin/) Using Fancybox to popup 'add' and 'edit' jQuery dialogs.
 * [Edit a collection of resources at once with Handsontable](https://medium.com/@mekdigital/activeadmin-edit-a-collection-of-resources-at-once-747a1b625fb6)
@@ -102,27 +99,20 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 
 ## Resources
 * [ActiveAdmin list of registered pages and resources](https://stackoverflow.com/questions/19549627/activeadmin-list-of-registered-pages-and-resources)
-* [[Set page title]]
 * [How to Handle Singletons in ActiveAdmin](https://www.viget.com/articles/how-to-handle-singletons-in-activeadmin)
 * [How to add has_one](https://github.com/activeadmin/activeadmin/issues/4614#issuecomment-305701650)
 * [[Define a resource inside an engine]]
-* [[How to display the version tag and commit hash of the currently deployed source on the dashboard]]
 
 ## [Forms](#forms)
 * [A Minimalist Guide to Customizing ActiveAdmin Forms](https://spin.atomicobject.com/2016/05/20/customize-activeadmin-forms/)
-* [[Form Partial Tricks]]
 * [[Nested forms with polymorphic association in Active Admin Formtastic]]
 * [Adding forms to ActiveAdmin custom pages](https://asafdav2.github.io/2016/adding-forms-to-activeadmin-custom-pages/)
 * [Formtastic without ActiveRecord](http://dondoh-blog.tumblr.com/post/4142258573/formtastic-without-activerecord)
 * [[Showing an uploaded image in the form]]
-* [[Nested model form image upload]]
 * [Uploading Files](https://spin.atomicobject.com/2016/01/29/uploading-files-active-admin/)
 * [Uploading Files Using Paperclip](https://spin.atomicobject.com/2016/07/23/file-upload-active-admin-paperclip/)
 * [[Deleting Paperclip Attachments with ActiveAdmin]]
 * [How to add Attachinary input in rails active admin](https://stackoverflow.com/questions/44413120/how-to-add-attachinary-input-in-rails-active-admin) Uses [Attachinary](http://cloudinary.com/blog/attachinary_a_modern_attachments_solution_for_ruby_on_rails)
-* [[CKEditor integration]]
-* [[Combine datetime picker with activeadmin]]
-* [[Change datepicker I18n]]
 * [Rails 3 Nested Models in one form using Formtastic and Cocoon gems](http://maxivak.com/rails-3-nested-models-in-one-form-using-formtastic-and-cocoon-gems/)
 * [ActiveAdmin vs Nested Models vs Formtastic vs Acts as Relation](https://coderwall.com/p/cms9ma/) Using ActiveAdmin with multi-table inheritance (MTI)
 * [ActiveAdmin + dry-validation](https://medium.com/@N.I/activeadmin-dry-validation-2cc51e8787f9)
@@ -133,28 +123,15 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [ActiveAdmin Tables](http://codequizzes.wordpress.com/2013/05/22/activeadmin-tables/)
 * [ActiveAdmin simple_table](http://rubyglasses.blogspot.com.br/2015/02/activeadmin-simpletable.html) A simple HTML table component in Arbre.
 * [Pagination on table_for inside sections and panels](https://github.com/activeadmin/activeadmin/issues/1116)
-* [[Duplicate row]]
 
 ## Charts
 * [Adding Google Charts to your Active Admin Application](https://spin.atomicobject.com/2016/11/23/adding-google-charts-active-admin-application/) uses Chartkick
 * [Custom activeadmin pages with charts](http://juanda.me/create-custom-activeadmin-pages-with-charts)
 
-## Other
-* [[Switching locale]]
-* [[Specifying locale]]
-* [[Include javascript before the rest of the active_admin javascripts]]
-* [[Monkey patching ActiveAdmin internals to display images by default in tables, forms, and shows]]
-* [[Testing your ActiveAdmin controllers with RSpec]]
-* [[Testing ActiveAdmin within another gem using RSpec and Combustion]]
-
 ## Third-party
 
 ### Integrating with other gems
 * [[Auditing via paper_trail (change history)]]
-* [[Use Spork]]
-* [[How to work with AASM]]
-* [[How to work with acts-as-taggable-on]]
-* [[How to Add In Page Editing Using Gem best_in_place]]
 
 See also [[Plugins]]
 
