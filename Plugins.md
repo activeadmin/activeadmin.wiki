@@ -31,9 +31,6 @@ See also [[Auditing via paper_trail (change history)]]
 * [ActiveAdmin Custom Layout](https://github.com/bys-control/activeadmin_custom_layout) Use tags to customize application layout as with any non-ActiveAdmin Rails application.
 * [ActiveAdmin Sidebar](https://github.com/activeadmin-plugins/active_admin_sidebar) Provides ability to manipulate sidebar position (Fivell).
 
-## Themes
-Moved [here](Themes)
-
 ## Translations
 * [ActiveAdmin Globalize](https://github.com/fabn/activeadmin-globalize) Translate resource fields.  Forked from [original by Stefano Verna](https://github.com/stefanoverna/activeadmin-globalize3).
 * [ActiveAdmin Translate](https://github.com/netzpirat/activeadmin-translate) Translate models with Globalize.
