@@ -1,1 +1,0 @@
-This page has been imported into the [official docs](https://github.com/activeadmin/activeadmin/blob/master/docs/0-installation.md#will_paginate). If you'd like to change something, please submit a PR.
