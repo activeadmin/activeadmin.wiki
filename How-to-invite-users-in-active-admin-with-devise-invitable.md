@@ -1,1 +1,0 @@
-Here is a [gist demonstrating devise_invitable with Active Admin](https://gist.github.com/mikeatlas/5628317).
