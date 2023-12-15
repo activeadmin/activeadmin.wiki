@@ -5,7 +5,5 @@
 * [Index pages](https://github.com/activeadmin/activeadmin/wiki#index-pages-filters-and-scopes)
 * [Forms](https://github.com/activeadmin/activeadmin/wiki#forms)
 * [[Plugins]]
-* [[Themes]]
-* [[Upgrading ActiveAdmin]]
 * [[Who uses Active Admin]]
 * [[Alternatives]]
