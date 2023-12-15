@@ -6,7 +6,7 @@ Part of the upgrade project is to update our docs to use a simple, off-the-shelf
 
 ActiveAdmin v4 is built for a host app that uses `cssbundling-rails` (TailwindCSS) and `jsbundling-rails` (Flowbite and Rails UJS). Partials can be modified to support a different asset management library, e.g. Shakapacker.
 
-Important: the add/remove functionality for has-many forms remains supported, but there is **no has-many-sortable functionality** in this release. If that is a critical need for your integration, **please, do not upgrade**. We are open to proposals from the community as we have no plans on adding that functionality.
+Important: the add/remove functionality for has-many forms remains supported, but there is **no has-many-sortable functionality** in this release. If that is a critical need, **do not upgrade**. We are open to proposals from the community as we have no plans on adding that functionality. We don't use the belongs_to/navigation_menu customization feature so you may encounter issues. 
 
 ### Breaking Changes
 - Webpacker support through config has been removed. You can now add or replace the HTML head defaults to use Webpacker, Shakapacker, etc.
