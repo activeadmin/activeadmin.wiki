@@ -21,7 +21,6 @@ Important: the add/remove functionality for has-many forms remains supported, bu
 - An ActiveAdmin::Component will no longer generate and add a CSS class using the component class name by default unless given. 
 - Custom `action_item` links are no longer styled by default. Add your own CSS class(es) or use the action_item_button class.
 - Typographic elements (e.g. headings, lists) are not styled by default. Use Tailwind’s official Typography plugin or add your own alternative, using a scoped class. 
-- The `<body>` element now uses data attributes instead of classes for dynamic values e.g. controller or action name.
 - If calling `active_admin_comments` directly, replace with `active_admin_comments_for(resource)`
 
 ### Enhancements:
