@@ -96,6 +96,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [Edit a collection of resources at once with Handsontable](https://medium.com/@mekdigital/activeadmin-edit-a-collection-of-resources-at-once-747a1b625fb6)
 * [Toggle visibility of the sidebar](https://medium.com/@mekdigital/activeadmin-add-a-button-toggle-the-sidebars-visibility-to-save-real-restate-708d89cb5972)
 * [Increase performance for index pagination count queries](https://medium.com/matic-insurance/how-to-make-ruby-on-rails-activeadmin-and-large-postgresql-tables-friends-again-af199b96f25)
+* [Showing a New Resource form underneath the index table](https://stackoverflow.com/questions/78352219/how-to-show-the-new-resource-form-below-the-activeadmin-index-page/78352220)
 
 ## Resources
 * [ActiveAdmin list of registered pages and resources](https://stackoverflow.com/questions/19549627/activeadmin-list-of-registered-pages-and-resources)
