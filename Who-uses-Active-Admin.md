@@ -37,6 +37,7 @@
 
 ### Europe
 * [Codevise](https://codevise.de/) - Cologne
+* [Olio](https://olioapp.com/) - United Kingdom - A waste reduction/sharing app
 * [RST Group](https://rst-it.com/en)
 * [RotorMatch](https://www.rotormatch.com/) - Drone race management solution
 
